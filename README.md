@@ -1,48 +1,25 @@
-[![](https://visitcount.itsvg.in/api?id=Briellayourbae&label=Profile%20Views&color=11&pretty=true)](https://visitcount.itsvg.in)
-<br/>
-<h1 align="center">🜏<br> 
-hello, I am a HUMAN </h1>
-
-<br/>
-
 <div align="center">
- 🔭I’m currently learning 'database' <br>
-⚡Fun fact? I can transform into 'Ultraman'
- </div>
- 
 
- <br/><hr>
- <h2 align="center">👁️Connect with me!👁️</h2>
-<div align="center"> 
-<a href="https://codepen.io/briella-yb" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/codepen.svg" alt="briella-yb" height="30" width="40" /></a>
-<a href="https://stackoverflow.com/users/23496904" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/stack-overflow.svg" alt="23496904" height="30" width="40" /></a>
-<a href="https://instagram.com/voidbriella" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="briella.yb" height="30" width="40" /></a>
-<a href="https://www.hackerrank.com/briellayb" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hackerrank.svg" alt="briellayb" height="30" width="40" /></a>
-<a href="https://www.hackerearth.com/@brielllayb" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hackerearth.svg" alt="@brielllayb" height="30" width="40" /></a>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" width="100%" alt="Hi, I&#x27;m BrieLLa"></picture>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-l-dark.svg"><img src="assets/social-l-light.svg" width="35.173%" alt=""></picture><a href="https://www.instagram.com/voidbriella/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-1-dark.svg"><img src="assets/social-1-light.svg" width="18.836%" alt="instagram"></picture></a><a href="https://x.com/yureix8"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-2-dark.svg"><img src="assets/social-2-light.svg" width="10.814%" alt="x"></picture></a><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-r-dark.svg"><img src="assets/social-r-light.svg" width="35.173%" alt=""></picture>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/about-dark.svg"><img src="assets/about-light.svg" width="100%" alt="About me"></picture>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"><img src="assets/stack-light.svg" width="100%" alt="Tech stack"></picture>
+
+<a href="https://github.com/briellaYourBae/projectAmpuCoffe"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-projectampucoffe-dark.svg"><img src="assets/project-projectampucoffe-light.svg" width="49%" alt="projectAmpuCoffe"></picture></a>&nbsp;<a href="https://github.com/briellaYourBae/LegacyTrace"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-legacytrace-dark.svg"><img src="assets/project-legacytrace-light.svg" width="49%" alt="LegacyTrace"></picture></a>
+
+<a href="https://github.com/briellaYourBae/dindukcapil.oye"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-dindukcapil-oye-dark.svg"><img src="assets/project-dindukcapil-oye-light.svg" width="49%" alt="dindukcapil.oye"></picture></a>&nbsp;<a href="https://github.com/briellaYourBae/UmmiMandiri"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-ummimandiri-dark.svg"><img src="assets/project-ummimandiri-light.svg" width="49%" alt="UmmiMandiri"></picture></a>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg"><img src="assets/stats-light.svg" width="100%" alt="GitHub activity"></picture>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/streak-dark.svg"><img src="assets/streak-light.svg" width="100%" alt="Streak"></picture>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/wave-dark.svg"><img src="assets/wave-light.svg" width="100%" alt=""></picture>
+
+<a href="https://byb-iota.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-1-dark.svg"><img src="assets/button-1-light.svg" width="auto" alt="My website"></picture></a>&nbsp;&nbsp;<a href="https://github.com/briellaYourBae?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-2-dark.svg"><img src="assets/button-2-light.svg" width="auto" alt="All repositories"></picture></a>
+
+<a href="https://metawka.github.io/expressive-profile/?from=briellaYourBae"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/credit-dark.svg"><img src="assets/credit-light.svg" width="auto" alt="Made with Expressive Profile"></picture></a>
 
 </div>
-
-<br><hr>
-
-<h2 align="center">⚒️ Languages-Tools ⚒️</h2>
-<div align="center">
-    <img src="https://skillicons.dev/icons?i=html,css,javascript,java" />
-    <img src="https://skillicons.dev/icons?i=tailwind,bootstrap,mysql,github,git,vscode" /><br>
- <img src="https://skillicons.dev/icons?i=linux,photoshop,figma" /><br>
-</div>
-
-<br/>
-
-<h2 align="center">⚡ Stats ⚡</h2>
-<img alt"my stats" width="45%" src="https://github-readme-stats.vercel.app/api?username=briellaYourBae"/> <br> 
-<img alt="briellayourbae" width="45%" src="https://github-readme-streak-stats.herokuapp.com/?user=briellayourbae&"/> <br> 
-<img alt"language" width="45%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=briellaYourBae&layout=compact"/><br>
-
-<br>
-<div>
-<h2 align="center"> 🎶 Other🎶 </h2>
-<a href="https://app.daily.dev/briella"><img align="center" src="https://api.daily.dev/devcards/0156cfc9046c4ccfaecb45fd5b0f48ba.png?r=9rt" width="400" alt="BrieLLa's Dev Card"/></a>
-
-<h1 align="center">𖤐</h1>
-</div>
-
