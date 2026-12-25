@@ -1,0 +1,730 @@
+{
+ "key": "1cbe2e05",
+ "stars": 0,
+ "contributions": 212,
+ "repos": 63,
+ "followers": 14,
+ "languages": [
+  [
+   "CSS",
+   4408264
+  ],
+  [
+   "PHP",
+   1418916
+  ],
+  [
+   "JavaScript",
+   1416463
+  ],
+  [
+   "HTML",
+   1108180
+  ],
+  [
+   "Blade",
+   867115
+  ],
+  [
+   "TypeScript",
+   685154
+  ],
+  [
+   "Hack",
+   288631
+  ]
+ ],
+ "days": [
+  [
+   {
+    "c": 0,
+    "day": 6,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 7,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 8,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 9,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 10,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 11,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 12,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 0,
+    "day": 13,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 14,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 15,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 16,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 17,
+    "today": false
+   },
+   {
+    "c": 1,
+    "day": 18,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 19,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 0,
+    "day": 20,
+    "today": false
+   },
+   {
+    "c": 9,
+    "day": 21,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 22,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 23,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 24,
+    "today": false
+   },
+   {
+    "c": 5,
+    "day": 25,
+    "today": true
+   },
+   null
+  ]
+ ],
+ "streak": {
+  "current": 1,
+  "longest": 6
+ },
+ "pins": [
+  {
+   "name": "briellaYourBae",
+   "url": "https://github.com/briellaYourBae/briellaYourBae",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  }
+ ],
+ "all": [
+  {
+   "name": "bybneo",
+   "url": "https://github.com/briellaYourBae/bybneo",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "UmmiMandiriBackend",
+   "url": "https://github.com/briellaYourBae/UmmiMandiriBackend",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "PHP",
+   "topics": []
+  },
+  {
+   "name": "UmmiMandiri",
+   "url": "https://github.com/briellaYourBae/UmmiMandiri",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "bybv2",
+   "url": "https://github.com/briellaYourBae/bybv2",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "HTML",
+   "topics": []
+  },
+  {
+   "name": "AmpuCoffeUIUX",
+   "url": "https://github.com/briellaYourBae/AmpuCoffeUIUX",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "HTML",
+   "topics": []
+  },
+  {
+   "name": "projectAmpuCoffe",
+   "url": "https://github.com/briellaYourBae/projectAmpuCoffe",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "PHP",
+   "topics": []
+  },
+  {
+   "name": "Sterrrr",
+   "url": "https://github.com/briellaYourBae/Sterrrr",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "HTML",
+   "topics": []
+  },
+  {
+   "name": "pemweb-Prak3",
+   "url": "https://github.com/briellaYourBae/pemweb-Prak3",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "HTML",
+   "topics": []
+  },
+  {
+   "name": "SabdaLekha",
+   "url": "https://github.com/briellaYourBae/SabdaLekha",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "HTML",
+   "topics": []
+  },
+  {
+   "name": "secret-o2n",
+   "url": "https://github.com/briellaYourBae/secret-o2n",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "s2texample",
+   "url": "https://github.com/briellaYourBae/s2texample",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "HTML",
+   "topics": []
+  },
+  {
+   "name": "mystar",
+   "url": "https://github.com/briellaYourBae/mystar",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "estar",
+   "url": "https://github.com/briellaYourBae/estar",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "HTML",
+   "topics": []
+  },
+  {
+   "name": "brieLLasparepart",
+   "url": "https://github.com/briellaYourBae/brieLLasparepart",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Blade",
+   "topics": []
+  },
+  {
+   "name": "prak1---pemvis",
+   "url": "https://github.com/briellaYourBae/prak1---pemvis",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "C#",
+   "topics": []
+  },
+  {
+   "name": "accompanied-by-nextjs",
+   "url": "https://github.com/briellaYourBae/accompanied-by-nextjs",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "LegacyTrace",
+   "url": "https://github.com/briellaYourBae/LegacyTrace",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "nyoba",
+   "url": "https://github.com/briellaYourBae/nyoba",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "final-project-alpro-si25a",
+   "url": "https://github.com/briellaYourBae/final-project-alpro-si25a",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "Freelance-Landing-Pages",
+   "url": "https://github.com/briellaYourBae/Freelance-Landing-Pages",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "HTML",
+   "topics": []
+  },
+  {
+   "name": "AboutSI25A",
+   "url": "https://github.com/briellaYourBae/AboutSI25A",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "LinkrellInstagram",
+   "url": "https://github.com/briellaYourBae/LinkrellInstagram",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "HTML",
+   "topics": []
+  },
+  {
+   "name": "bybnw",
+   "url": "https://github.com/briellaYourBae/bybnw",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "HTML",
+   "topics": []
+  },
+  {
+   "name": "startup-BriellaDev",
+   "url": "https://github.com/briellaYourBae/startup-BriellaDev",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "HTML",
+   "topics": []
+  },
+  {
+   "name": "Algoritma-dan-pemrograman-prak1",
+   "url": "https://github.com/briellaYourBae/Algoritma-dan-pemrograman-prak1",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "opentable-biliard",
+   "url": "https://github.com/briellaYourBae/opentable-biliard",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "Ujian-Sertifikasi-Kompetensi-USK2025-",
+   "url": "https://github.com/briellaYourBae/Ujian-Sertifikasi-Kompetensi-USK2025-",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "PHP",
+   "topics": []
+  },
+  {
+   "name": "example-fill",
+   "url": "https://github.com/briellaYourBae/example-fill",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "PHP",
+   "topics": []
+  },
+  {
+   "name": "lyb",
+   "url": "https://github.com/briellaYourBae/lyb",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "CSS",
+   "topics": []
+  },
+  {
+   "name": "byb",
+   "url": "https://github.com/briellaYourBae/byb",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "HTML",
+   "topics": []
+  },
+  {
+   "name": "dindukcapil.oye",
+   "url": "https://github.com/briellaYourBae/dindukcapil.oye",
+   "text": "\"Official website project for the Department of Population and Civil Registration, created as part of my internship experience.\"",
+   "fork": false,
+   "stars": 0,
+   "language": "CSS",
+   "topics": []
+  },
+  {
+   "name": "DINDUKCAPIL-2",
+   "url": "https://github.com/briellaYourBae/DINDUKCAPIL-2",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "DINDUKCAPIL",
+   "url": "https://github.com/briellaYourBae/DINDUKCAPIL",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "PHP",
+   "topics": []
+  },
+  {
+   "name": "CRUD",
+   "url": "https://github.com/briellaYourBae/CRUD",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "PHP",
+   "topics": []
+  },
+  {
+   "name": "FirstBlog",
+   "url": "https://github.com/briellaYourBae/FirstBlog",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "PHP",
+   "topics": []
+  },
+  {
+   "name": "kasir",
+   "url": "https://github.com/briellaYourBae/kasir",
+   "text": "PBO",
+   "fork": false,
+   "stars": 0,
+   "language": "Java",
+   "topics": []
+  },
+  {
+   "name": "Python",
+   "url": "https://github.com/briellaYourBae/Python",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "jsbasicmapil",
+   "url": "https://github.com/briellaYourBae/jsbasicmapil",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "inpy",
+   "url": "https://github.com/briellaYourBae/inpy",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "boilerplatemvc",
+   "url": "https://github.com/briellaYourBae/boilerplatemvc",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "ToDoList",
+   "url": "https://github.com/briellaYourBae/ToDoList",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "HTML",
+   "topics": []
+  },
+  {
+   "name": "KI-2",
+   "url": "https://github.com/briellaYourBae/KI-2",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "PHP",
+   "topics": []
+  },
+  {
+   "name": "phpmvcbasic",
+   "url": "https://github.com/briellaYourBae/phpmvcbasic",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "PHP",
+   "topics": []
+  },
+  {
+   "name": "itsme-1",
+   "url": "https://github.com/briellaYourBae/itsme-1",
+   "text": "",
+   "fork": true,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "mvc",
+   "url": "https://github.com/briellaYourBae/mvc",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Hack",
+   "topics": []
+  },
+  {
+   "name": "404.github.io",
+   "url": "https://github.com/briellaYourBae/404.github.io",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "CSS",
+   "topics": []
+  },
+  {
+   "name": "php",
+   "url": "https://github.com/briellaYourBae/php",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "PHP",
+   "topics": []
+  },
+  {
+   "name": "MiddleSIX",
+   "url": "https://github.com/briellaYourBae/MiddleSIX",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "PHP",
+   "topics": []
+  },
+  {
+   "name": "middleFive",
+   "url": "https://github.com/briellaYourBae/middleFive",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "PHP",
+   "topics": []
+  },
+  {
+   "name": "OurTask",
+   "url": "https://github.com/briellaYourBae/OurTask",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "HTML",
+   "topics": []
+  },
+  {
+   "name": "blank",
+   "url": "https://github.com/briellaYourBae/blank",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "zero",
+   "url": "https://github.com/briellaYourBae/zero",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "231024",
+   "url": "https://github.com/briellaYourBae/231024",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Java",
+   "topics": []
+  },
+  {
+   "name": "who",
+   "url": "https://github.com/briellaYourBae/who",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "HTML",
+   "topics": []
+  },
+  {
+   "name": "whoinheritance",
+   "url": "https://github.com/briellaYourBae/whoinheritance",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Java",
+   "topics": []
+  },
+  {
+   "name": "WhoAmi",
+   "url": "https://github.com/briellaYourBae/WhoAmi",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "HTML",
+   "topics": []
+  },
+  {
+   "name": "itsme",
+   "url": "https://github.com/briellaYourBae/itsme",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "HTML",
+   "topics": []
+  },
+  {
+   "name": "briellaYourBae",
+   "url": "https://github.com/briellaYourBae/briellaYourBae",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "void-nonvoid",
+   "url": "https://github.com/briellaYourBae/void-nonvoid",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Java",
+   "topics": []
+  },
+  {
+   "name": "loop-for-while",
+   "url": "https://github.com/briellaYourBae/loop-for-while",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Java",
+   "topics": []
+  },
+  {
+   "name": "percabangan-if",
+   "url": "https://github.com/briellaYourBae/percabangan-if",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Java",
+   "topics": []
+  },
+  {
+   "name": "inheritance",
+   "url": "https://github.com/briellaYourBae/inheritance",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Java",
+   "topics": []
+  },
+  {
+   "name": "tugas15.github.io",
+   "url": "https://github.com/briellaYourBae/tugas15.github.io",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "HTML",
+   "topics": []
+  }
+ ]
+}
