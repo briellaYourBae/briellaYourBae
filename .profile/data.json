@@ -1,33 +1,33 @@
 {
- "key": "f87705d5",
+ "key": "8f42cd83",
  "stars": 0,
- "contributions": 222,
+ "contributions": 232,
  "repos": 64,
  "followers": 14,
  "languages": [
   [
    "CSS",
-   4408603
+   4413083
   ],
   [
    "PHP",
-   1475032
+   1418916
   ],
   [
    "JavaScript",
-   1417098
+   1416463
   ],
   [
    "HTML",
-   1108180
+   1108585
   ],
   [
    "Blade",
-   939417
+   867115
   ],
   [
    "TypeScript",
-   685154
+   709935
   ],
   [
    "Hack",
@@ -133,14 +133,18 @@
    {
     "c": 5,
     "day": 31,
+    "today": false
+   },
+   {
+    "c": 10,
+    "day": 1,
     "today": true
    },
-   null,
    null
   ]
  ],
  "streak": {
-  "current": 1,
+  "current": 2,
   "longest": 6
  },
  "pins": [
@@ -161,7 +165,7 @@
    "text": "",
    "fork": false,
    "stars": 0,
-   "language": "Blade",
+   "language": "TypeScript",
    "topics": []
   },
   {
