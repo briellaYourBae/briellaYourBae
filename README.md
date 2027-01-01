@@ -4,7 +4,7 @@
 
 
 
-<div align="center">
+<!-- <div align="center">
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" width="100%" alt="Hi, I&#x27;m BrieLLa"></picture>
 
@@ -28,4 +28,4 @@
 
 <a href="https://metawka.github.io/expressive-profile/?from=briellaYourBae"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/credit-dark.svg"><img src="assets/credit-light.svg" width="auto" alt="Made with Expressive Profile"></picture></a>
 
-</div>
+</div> -->
