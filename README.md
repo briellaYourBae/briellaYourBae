@@ -1,25 +1,43 @@
-<div align="center">
+# Paste over the matching sections of the generator script.
+PROFILE_FIELDS = [
+    ("Role", "Information Systems Student"),
+    ("Focus", "	Junior Fullstack Web Developer"),
+    ("Stack.Frontend", "HTML, CSS, JavaScript, React.js, Next.js, Tailwind CSS, Bootstrap"),
+    ("Stack.Backend", "PHP, Laravel, FilamentPHP, Node.js"),
+    ("Stack.Scripting", "	JavaScript, Python"),
+    ("Stack.Database", "MySQL, PostgreSQL, SQLite, Supabase"),
+    ("Environment", "Windows, Linux, Manjaro, Git, GitHub, VS Code"),
+    ("Interests", "Fullstack Development, Web Development, Software Engineering'cybersecurity'"),
+    ("Contact.GitHub", "https://github.com/briellaYourBae"),
+    ("GitHub.Repos", "64"),
+    ("GitHub.Stars", "0"),
+    ("GitHub.Followers", "14"),
+    ("GitHub.Languages", "HTML, PHP, Java, JavaScript"),
+]
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" width="100%" alt="Hi, I&#x27;m BrieLLa"></picture>
+PROMPT_COMMANDS = [
+    "informatics student",
+    "junior web developer",
+    "cybersecurity enthusiast",
+]
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-l-dark.svg"><img src="assets/social-l-light.svg" width="35.173%" alt=""></picture><a href="https://www.instagram.com/voidbriella/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-1-dark.svg"><img src="assets/social-1-light.svg" width="18.836%" alt="instagram"></picture></a><a href="https://x.com/yureix8"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-2-dark.svg"><img src="assets/social-2-light.svg" width="10.814%" alt="x"></picture></a><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-r-dark.svg"><img src="assets/social-r-light.svg" width="35.173%" alt=""></picture>
+BG_COLOR = "#0b1120"
+TITLEBAR_COLOR = "#141c30"
+TITLE_TEXT_COLOR = "#7f8aa6"
+ACCENT = "#5dc9f2"
+HEADER_COLOR = "#e8384f"
+LABEL_COLOR = "#ffffff"
+VALUE_COLOR = "#5dc9f2"
+PALETTE = ["#0b1120", "#e8384f", "#3ddc84", "#ffd166", "#4d8cff", "#b16cff", "#39e0d0", "#e8e8e8"]
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/about-dark.svg"><img src="assets/about-light.svg" width="100%" alt="About me"></picture>
+RAMP = " .:+#@"
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"><img src="assets/stack-light.svg" width="100%" alt="Tech stack"></picture>
+ART_COLS = 40
 
-<a href="https://github.com/briellaYourBae/projectAmpuCoffe"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-projectampucoffe-dark.svg"><img src="assets/project-projectampucoffe-light.svg" width="49%" alt="projectAmpuCoffe"></picture></a>&nbsp;<a href="https://github.com/briellaYourBae/LegacyTrace"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-legacytrace-dark.svg"><img src="assets/project-legacytrace-light.svg" width="49%" alt="LegacyTrace"></picture></a>
+PROMPT_TYPE_SPEED = 0.08
+PROMPT_DELETE_SPEED = 0.045
+PROMPT_HOLD_TIME = 1.1
+PROMPT_GAP_TIME = 0.4
+PROMPT_CHAR_W = 9
 
-<a href="https://github.com/briellaYourBae/dindukcapil.oye"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-dindukcapil-oye-dark.svg"><img src="assets/project-dindukcapil-oye-light.svg" width="49%" alt="dindukcapil.oye"></picture></a>&nbsp;<a href="https://github.com/briellaYourBae/UmmiMandiri"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-ummimandiri-dark.svg"><img src="assets/project-ummimandiri-light.svg" width="49%" alt="UmmiMandiri"></picture></a>
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg"><img src="assets/stats-light.svg" width="100%" alt="GitHub activity"></picture>
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/streak-dark.svg"><img src="assets/streak-light.svg" width="100%" alt="Streak"></picture>
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/wave-dark.svg"><img src="assets/wave-light.svg" width="100%" alt=""></picture>
-
-<a href="https://byb-iota.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-1-dark.svg"><img src="assets/button-1-light.svg" width="auto" alt="My website"></picture></a>&nbsp;&nbsp;<a href="https://github.com/briellaYourBae?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-2-dark.svg"><img src="assets/button-2-light.svg" width="auto" alt="All repositories"></picture></a>
-
-<a href="https://metawka.github.io/expressive-profile/?from=briellaYourBae"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/credit-dark.svg"><img src="assets/credit-light.svg" width="auto" alt="Made with Expressive Profile"></picture></a>
-
-</div>
+# export GITHUB_LOGIN=briellaYourBae
